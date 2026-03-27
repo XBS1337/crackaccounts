@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.mod.mixins",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MinecraftMixin",
+    "GuiMultiplayerMixin",
+    "SessionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

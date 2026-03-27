@@ -1,0 +1,14 @@
+{
+    "name": "ExampleMod",
+    "modId": "examplemod",
+    "entryPoints": [
+        "com.example.mod.ExampleMod"
+    ],
+    "mixinConfigs": [
+        "examplemod.mixins.json"
+    ],
+    "hooks": [
+        "com.example.mod.hook.MinecraftHook"
+    ],
+    "namespace": "mcp-named"
+}
